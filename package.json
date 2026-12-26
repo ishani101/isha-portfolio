@@ -1,0 +1,10 @@
+{
+  "name": "isha-bhalala-portfolio",
+  "private": true,
+  "version": "2.0.0",
+  "scripts": {
+    "start": "node ./frontend/node_modules/vite/bin/vite.js --root frontend --open",
+    "install:frontend": "npm --prefix frontend install",
+    "build": "npm --prefix frontend run build"
+  }
+}
